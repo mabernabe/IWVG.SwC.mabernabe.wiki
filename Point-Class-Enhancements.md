@@ -1,3 +1,3 @@
-# Feature#01
+## Feature#01
 
 Esta mejora de la clase Point consiste en incorporar una nueva coordenada z a la clase. Actualmente la clase coordenada representa un punto en un sistema de coordenadas de dos dimensiones (x,y). Con la nueva mejora cada objeto de la clase representa un punto en un sistema de coordenadas de tres dimensiones (x,y,z). Es necesario modificar los métodos actuales de la clase y los test asociados. 
